@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雲海列島 — Cloudsea Archipelago</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101820; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #2f7fb8; image-rendering: auto; }
+  #note { color: #8fa8bd; font: 13px sans-serif; text-align: center; padding: 8px 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="note">雲海列島 Cloudsea Archipelago — WASD 移動 · Shift 跑 · E 上車 · F 下車 · M 地圖 · N 靜音 · P 暫停 · R 重開</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
